@@ -1,16 +1,12 @@
 {
-  "aggiornato": "29/12/2026 04:34 UTC",
-  "data_analisi": "28/12/2026",
-  "ultimo_close": 27924,
-  "probabilita": 82.5,
+  "aggiornato": "30/12/2026 03:17 UTC",
+  "data_analisi": "29/12/2026",
+  "ultimo_close": 27755,
+  "probabilita": 89.1,
   "soglia": 54.0,
   "segnale": "LONG",
   "emoji": "&#x1F7E2;",
   "storico": [
-    {
-      "data": "17/12",
-      "close": 27406
-    },
     {
       "data": "18/12",
       "close": 27827
@@ -34,12 +30,16 @@
     {
       "data": "28/12",
       "close": 27925
+    },
+    {
+      "data": "29/12",
+      "close": 27756
     }
   ],
   "indicatori": {
-    "RSI_14": 63.9,
-    "MACD": 103.7,
-    "VIX": 15.4,
-    "BB_pos": 79.2
+    "RSI_14": 60.2,
+    "MACD": 125.3,
+    "VIX": 15.6,
+    "BB_pos": 71.9
   }
 }
